@@ -1,0 +1,679 @@
+{
+  "muhammad": {
+    "name": "Muhammad ﷺ",
+    "role": "Prophet and messenger of Allah",
+    "bio": "Son of Abdullah and Aminah, of the Banu Hashim clan of Quraysh. This application traces his life from his birth to his death.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abdullah ibn Abd al-Muttalib; child or descendant : al-Qasim ibn Muhammad; child or descendant : Zaynab bint Muhammad; child or descendant : Ruqayyah bint Muhammad; child or descendant : Umm Kulthum bint Muhammad; child or descendant : Abdullah ibn Muhammad."
+      }
+    ]
+  },
+  "khadijah": {
+    "name": "Khadijah bint Khuwaylid",
+    "role": "First wife of the Prophet ﷺ",
+    "bio": "A respected businesswoman of Makkah. She married Muhammad ﷺ before the revelation and supported him from the first moments of the mission. She died shortly before the Hijrah.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: spouse : Muhammad ﷺ; child or descendant : al-Qasim ibn Muhammad; child or descendant : Zaynab bint Muhammad; child or descendant : Ruqayyah bint Muhammad; child or descendant : Umm Kulthum bint Muhammad; child or descendant : Abdullah ibn Muhammad."
+      }
+    ]
+  },
+  "abu_bakr": {
+    "name": "Abu Bakr as-Siddiq",
+    "role": "Close Companion, first caliph",
+    "bio": "A longtime Companion of the Prophet ﷺ. He accompanied him on the Hijrah, notably in the Cave of Thawr, and became the first caliph after his death.",
+    "bioSections": []
+  },
+  "abu_talib": {
+    "name": "Abu Talib",
+    "role": "Uncle and protector",
+    "bio": "The Prophet's ﷺ paternal uncle, who took him in after the death of Abd al-Muttalib and then protected him against Quraysh. According to the reported accounts, he died without having embraced Islam.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib; child or descendant : Ali ibn Abi Talib; child or descendant : Ja'far ibn Abi Talib; spouse : Fatimah bint Asad."
+      }
+    ]
+  },
+  "aminah": {
+    "name": "Aminah bint Wahb",
+    "role": "Mother of the Prophet ﷺ",
+    "bio": "She died while her son was still a child, according to tradition on the way back from a trip to Yathrib.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: spouse : Abdullah ibn Abd al-Muttalib; child or descendant : Muhammad ﷺ."
+      }
+    ]
+  },
+  "abdullah": {
+    "name": "Abdullah ibn Abd al-Muttalib",
+    "role": "Father of the Prophet ﷺ",
+    "bio": "He died before the birth of his son or shortly after, according to the accounts.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib; child or descendant : Muhammad ﷺ; spouse : Aminah bint Wahb."
+      }
+    ]
+  },
+  "abd_al_muttalib": {
+    "name": "Abd al-Muttalib",
+    "role": "Grandfather and guardian",
+    "bio": "A respected chief of Makkah, he took in his grandson after Aminah's death, then died a few years later.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Hashim ibn Abd Manaf; child or descendant : Abdullah ibn Abd al-Muttalib; child or descendant : Abu Talib; child or descendant : Hamzah ibn Abd al-Muttalib; child or descendant : al-Abbas ibn Abd al-Muttalib; child or descendant : Abu Lahab."
+      }
+    ]
+  },
+  "halimah": {
+    "name": "Halimah as-Sa'diyyah",
+    "role": "Wet nurse",
+    "bio": "A woman of the Banu Sa'd who nursed the Prophet ﷺ and raised him in his first years, following the custom of the Qurayshis.",
+    "bioSections": []
+  },
+  "ali": {
+    "name": "Ali ibn Abi Talib",
+    "role": "Cousin, Companion, fourth caliph",
+    "bio": "The Prophet's ﷺ cousin, raised in his household. He is counted among the very first believers and slept in the Prophet's ﷺ bed on the night of Quraysh's plot.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abu Talib; spouse : Fatimah bint Muhammad; parent or ancestor : Fatimah bint Asad."
+      }
+    ]
+  },
+  "bilal": {
+    "name": "Bilal ibn Rabah",
+    "role": "Companion, first muezzin",
+    "bio": "A freed slave of Abyssinian origin, tortured for his faith in Makkah, then freed by Abu Bakr. He became the first muezzin of Islam.",
+    "bioSections": []
+  },
+  "hamzah": {
+    "name": "Hamzah ibn Abd al-Muttalib",
+    "role": "Uncle and Companion",
+    "bio": "The Prophet's ﷺ uncle, he embraced Islam in Makkah and strengthened the community. He fell as a martyr at Uhud.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib."
+      }
+    ]
+  },
+  "umar": {
+    "name": "Umar ibn al-Khattab",
+    "role": "Companion, second caliph",
+    "bio": "He embraced Islam in Makkah, according to tradition around the sixth year of the mission, and later became the second caliph.",
+    "bioSections": []
+  },
+  "uthman": {
+    "name": "Uthman ibn Affan",
+    "role": "Companion, third caliph",
+    "bio": "An early convert. He emigrated to Abyssinia with Ruqayyah, the Prophet's ﷺ daughter, and later became the third caliph.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: spouse : Ruqayyah bint Muhammad; spouse : Umm Kulthum bint Muhammad."
+      }
+    ]
+  },
+  "zayd": {
+    "name": "Zayd ibn Harithah",
+    "role": "Companion",
+    "bio": "A freed servant of the Prophet's ﷺ household, counted among the first believers. He accompanied him notably to Ta'if.",
+    "bioSections": []
+  },
+  "jafar": {
+    "name": "Ja'far ibn Abi Talib",
+    "role": "Companion, spokesman in Abyssinia",
+    "bio": "The Prophet's ﷺ cousin. He spoke before the Negus on behalf of the emigrant Muslims.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abu Talib; parent or ancestor : Fatimah bint Asad."
+      }
+    ]
+  },
+  "najashi": {
+    "name": "An-Najashi (Ashama)",
+    "role": "King of Abyssinia",
+    "bio": "Christian ruler of the Kingdom of Aksum who granted protection to the emigrant Muslims.",
+    "bioSections": []
+  },
+  "musab": {
+    "name": "Mus'ab ibn Umayr",
+    "role": "Companion, envoy to Yathrib",
+    "bio": "Sent to teach the Quran to the people of Yathrib after the First Pledge of Al-Aqabah. He fell as a martyr at Uhud.",
+    "bioSections": []
+  },
+  "abu_ayyub": {
+    "name": "Abu Ayyub al-Ansari",
+    "role": "Companion of the Ansar",
+    "bio": "Host of the Prophet ﷺ on his arrival in Madinah.",
+    "bioSections": []
+  },
+  "abu_lahab": {
+    "name": "Abu Lahab",
+    "role": "Opposing uncle",
+    "bio": "An uncle of the Prophet ﷺ who openly opposed his message. Surah Al-Masad (111) concerns him.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib."
+      }
+    ]
+  },
+  "waraqah": {
+    "name": "Waraqa ibn Nawfal",
+    "role": "Cousin of Khadijah",
+    "bio": "A man versed in the Christian scriptures who, according to the account of the first revelation, confirmed Khadijah's words.",
+    "bioSections": []
+  },
+  "sumayyah": {
+    "name": "Sumayyah bint Khayyat",
+    "role": "Companion",
+    "bio": "An early Companion, persecuted with her family in Makkah. Tradition counts her among the first martyrs of Islam.",
+    "bioSections": []
+  },
+  "aisha": {
+    "name": "Aisha bint Abi Bakr",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "Daughter of Abu Bakr and wife of the Prophet ﷺ. The Prophet ﷺ died in her home.",
+    "bioSections": []
+  },
+  "hashim": {
+    "name": "Hashim ibn Abd Manaf",
+    "role": "Ancestor of Banu Hashim",
+    "bio": "Grandfather of Abd al-Muttalib and the namesake of the Banu Hashim clan.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd Manaf ibn Qusayy; child or descendant : Abd al-Muttalib."
+      }
+    ]
+  },
+  "abd_manaf": {
+    "name": "Abd Manaf ibn Qusayy",
+    "role": "Ancestor of Quraysh",
+    "bio": "An ancestor in the commonly transmitted lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Qusayy ibn Kilab; child or descendant : Hashim ibn Abd Manaf."
+      }
+    ]
+  },
+  "qusayy": {
+    "name": "Qusayy ibn Kilab",
+    "role": "Ancestor of Quraysh",
+    "bio": "A leading ancestor associated in traditional accounts with Quraysh’s authority in Makkah.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Kilab ibn Murrah; child or descendant : Abd Manaf ibn Qusayy."
+      }
+    ]
+  },
+  "kilab": {
+    "name": "Kilab ibn Murrah",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Murrah ibn Kaʿb; child or descendant : Qusayy ibn Kilab."
+      }
+    ]
+  },
+  "murrah": {
+    "name": "Murrah ibn Kaʿb",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Kaʿb ibn Luʾayy; child or descendant : Kilab ibn Murrah."
+      }
+    ]
+  },
+  "kab": {
+    "name": "Kaʿb ibn Luʾayy",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Luʾayy ibn Ghalib; child or descendant : Murrah ibn Kaʿb."
+      }
+    ]
+  },
+  "luayy": {
+    "name": "Luʾayy ibn Ghalib",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Ghalib ibn Fihr; child or descendant : Kaʿb ibn Luʾayy."
+      }
+    ]
+  },
+  "ghalib": {
+    "name": "Ghalib ibn Fihr",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Fihr ibn Malik; child or descendant : Luʾayy ibn Ghalib."
+      }
+    ]
+  },
+  "fihr": {
+    "name": "Fihr ibn Malik",
+    "role": "Ancestor of Quraysh",
+    "bio": "Traditionally identified with Quraysh’s eponymous ancestor.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Malik ibn al-Nadr; child or descendant : Ghalib ibn Fihr."
+      }
+    ]
+  },
+  "malik_ancestor": {
+    "name": "Malik ibn al-Nadr",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : al-Nadr ibn Kinanah; child or descendant : Fihr ibn Malik."
+      }
+    ]
+  },
+  "al_nadr": {
+    "name": "al-Nadr ibn Kinanah",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Kinanah ibn Khuzaymah; child or descendant : Malik ibn al-Nadr."
+      }
+    ]
+  },
+  "kinana": {
+    "name": "Kinanah ibn Khuzaymah",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Khuzaymah ibn Mudrikah; child or descendant : al-Nadr ibn Kinanah."
+      }
+    ]
+  },
+  "khuzayma": {
+    "name": "Khuzaymah ibn Mudrikah",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Mudrikah ibn Ilyas; child or descendant : Kinanah ibn Khuzaymah."
+      }
+    ]
+  },
+  "mudrika": {
+    "name": "Mudrikah ibn Ilyas",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Ilyas ibn Mudar; child or descendant : Khuzaymah ibn Mudrikah."
+      }
+    ]
+  },
+  "ilyas": {
+    "name": "Ilyas ibn Mudar",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Mudar ibn Nizar; child or descendant : Mudrikah ibn Ilyas."
+      }
+    ]
+  },
+  "mudar": {
+    "name": "Mudar ibn Nizar",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Nizar ibn Maʿadd; child or descendant : Ilyas ibn Mudar."
+      }
+    ]
+  },
+  "nizar": {
+    "name": "Nizar ibn Maʿadd",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Maʿadd ibn Adnan; child or descendant : Mudar ibn Nizar."
+      }
+    ]
+  },
+  "maadd": {
+    "name": "Maʿadd ibn Adnan",
+    "role": "Ancestor",
+    "bio": "An ancestor in the traditional lineage of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Adnan; child or descendant : Nizar ibn Maʿadd."
+      }
+    ]
+  },
+  "adnan": {
+    "name": "Adnan",
+    "role": "Traditional ancestor",
+    "bio": "The traditional genealogy of the Prophet ﷺ is generally traced to Adnan; earlier links are disputed.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: child or descendant : Maʿadd ibn Adnan."
+      }
+    ]
+  },
+  "fatimah_bint_asad": {
+    "name": "Fatimah bint Asad",
+    "role": "Wife of Abu Talib",
+    "bio": "Mother of Ali, Jaʿfar, ʿAqil and their brothers in the traditional family accounts.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: spouse : Abu Talib; child or descendant : Ali ibn Abi Talib; child or descendant : Ja'far ibn Abi Talib."
+      }
+    ]
+  },
+  "al_abbas": {
+    "name": "al-Abbas ibn Abd al-Muttalib",
+    "role": "Paternal uncle",
+    "bio": "Paternal uncle of the Prophet ﷺ and an ancestor of the Abbasid line.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib."
+      }
+    ]
+  },
+  "safiyyah_bint_abd_al_muttalib": {
+    "name": "Safiyyah bint Abd al-Muttalib",
+    "role": "Paternal aunt",
+    "bio": "Paternal aunt of the Prophet ﷺ and mother of al-Zubayr ibn al-Awwam.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib."
+      }
+    ]
+  },
+  "al_harith": {
+    "name": "al-Harith ibn Abd al-Muttalib",
+    "role": "Paternal uncle",
+    "bio": "One of the sons of Abd al-Muttalib in the genealogical tradition.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Abd al-Muttalib."
+      }
+    ]
+  },
+  "qasim": {
+    "name": "al-Qasim ibn Muhammad",
+    "role": "Son",
+    "bio": "The eldest son of the Prophet ﷺ, who died in childhood according to the biographical tradition.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "zaynab_bint_muhammad": {
+    "name": "Zaynab bint Muhammad",
+    "role": "Daughter",
+    "bio": "The eldest daughter of the Prophet ﷺ in the commonly transmitted family accounts.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; child or descendant : Umamah bint Abi al-As; spouse : Abu al-As ibn al-Rabiʿ; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "ruqayyah": {
+    "name": "Ruqayyah bint Muhammad",
+    "role": "Daughter",
+    "bio": "Daughter of the Prophet ﷺ; she migrated to Abyssinia and was married to Uthman ibn Affan.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; spouse : Uthman ibn Affan; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "umm_kulthum": {
+    "name": "Umm Kulthum bint Muhammad",
+    "role": "Daughter",
+    "bio": "Daughter of the Prophet ﷺ; she later married Uthman ibn Affan.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; spouse : Uthman ibn Affan; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "fatimah_bint_muhammad": {
+    "name": "Fatimah bint Muhammad",
+    "role": "Daughter",
+    "bio": "Daughter of the Prophet ﷺ and wife of Ali ibn Abi Talib; mother of Hasan and Husayn.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; child or descendant : Hasan ibn Ali; child or descendant : Husayn ibn Ali; spouse : Ali ibn Abi Talib; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "abdullah_ibn_muhammad": {
+    "name": "Abdullah ibn Muhammad",
+    "role": "Son",
+    "bio": "A son of the Prophet ﷺ who died in childhood according to the biographical tradition.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; parent or ancestor : Khadijah bint Khuwaylid."
+      }
+    ]
+  },
+  "ibrahim": {
+    "name": "Ibrahim ibn Muhammad",
+    "role": "Son",
+    "bio": "Son of the Prophet ﷺ and Mariyah al-Qibtiyyah; he died in infancy.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Muhammad ﷺ; parent or ancestor : Mariyah al-Qibtiyyah."
+      }
+    ]
+  },
+  "hasan": {
+    "name": "Hasan ibn Ali",
+    "role": "Grandson",
+    "bio": "Son of Ali and Fatimah; grandson of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Fatimah bint Muhammad."
+      }
+    ]
+  },
+  "husayn": {
+    "name": "Husayn ibn Ali",
+    "role": "Grandson",
+    "bio": "Son of Ali and Fatimah; grandson of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Fatimah bint Muhammad."
+      }
+    ]
+  },
+  "umama": {
+    "name": "Umamah bint Abi al-As",
+    "role": "Granddaughter",
+    "bio": "Daughter of Zaynab bint Muhammad and Abu al-As ibn al-Rabiʿ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: parent or ancestor : Zaynab bint Muhammad."
+      }
+    ]
+  },
+  "abu_al_as": {
+    "name": "Abu al-As ibn al-Rabiʿ",
+    "role": "Son-in-law",
+    "bio": "Husband of Zaynab, daughter of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: spouse : Zaynab bint Muhammad."
+      }
+    ]
+  },
+  "sawda": {
+    "name": "Sawda bint Zamʿah",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ; she married him after the death of Khadijah.",
+    "bioSections": []
+  },
+  "hafsa": {
+    "name": "Hafsa bint Umar",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "Daughter of Umar ibn al-Khattab and one of the wives of the Prophet ﷺ.",
+    "bioSections": []
+  },
+  "umm_salama": {
+    "name": "Umm Salamah (Hind bint Abi Umayyah)",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ, remembered in the tradition for her counsel and knowledge.",
+    "bioSections": []
+  },
+  "zaynab_bint_jahsh": {
+    "name": "Zaynab bint Jahsh",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ; her marriage is discussed in Qur’an 33:37.",
+    "bioSections": []
+  },
+  "juwayriya": {
+    "name": "Juwayriyah bint al-Harith",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ, from Banu al-Mustaliq.",
+    "bioSections": []
+  },
+  "safiyya_bint_huyayy": {
+    "name": "Safiyyah bint Huyayy",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ, from a Jewish family of Khaybar.",
+    "bioSections": []
+  },
+  "umm_habiba": {
+    "name": "Umm Habibah (Ramlah bint Abi Sufyan)",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "Daughter of Abu Sufyan; she migrated to Abyssinia before marrying the Prophet ﷺ.",
+    "bioSections": []
+  },
+  "maymuna": {
+    "name": "Maymunah bint al-Harith",
+    "role": "Wife of the Prophet ﷺ",
+    "bio": "One of the wives of the Prophet ﷺ; her marriage took place in the later Medinan period.",
+    "bioSections": []
+  },
+  "mariya_al_qibtiyya": {
+    "name": "Mariyah al-Qibtiyyah",
+    "role": "Mother of Ibrahim",
+    "bio": "She was the mother of Ibrahim, the son of the Prophet ﷺ, according to the biographical tradition.",
+    "bioSections": [
+      {
+        "heading": "Family and genealogical connections",
+        "body": "In the genealogical structure adopted by this app, the displayed connections are: child or descendant : Ibrahim ibn Muhammad."
+      }
+    ]
+  },
+  "zaynab_bint_khuzayma": {
+    "name": "Zaynab bint Khuzayma",
+    "role": "Wife of the Prophet ﷺ, known as the Mother of the Poor",
+    "bio": "Zaynab bint Khuzayma al-Hilaliyya was one of the wives of the Prophet ﷺ. Known as Umm al-Masakin (“Mother of the Poor”), biographical notices remember her for generosity toward people in need. Her marriage to the Prophet was brief; sources differ about its exact duration and some chronological details.",
+    "bioSections": [
+      {
+        "heading": "Place in the Sīrah",
+        "body": "Biographical notices place her among the women who married the Prophet ﷺ in Madinah. They report an earlier marriage to ʿUbayda ibn al-Harith, who died at Badr, followed by her marriage to the Prophet. Sources do not agree on the exact year of the marriage or the length of their life together: some reports say a few months, while others give a longer period. She died during the Prophet’s lifetime."
+      },
+      {
+        "heading": "Family connections",
+        "body": "She is known as a wife of the Prophet ﷺ. One biographical notice also describes her as a maternal sister of Maymuna bint al-Harith. The application presents this as a reported maternal relationship, not as a paternal lineage."
+      },
+      {
+        "heading": "Reading notes",
+        "body": "Her title Umm al-Masakin is associated with generosity toward the poor. Reports differ about the marriage and death dates and the exact duration of the marriage. The application preserves these differences rather than imposing false chronological precision."
+      }
+    ]
+  },
+  "umayma_bint_abd_al_muttalib": {
+    "name": "Umayma bint Abd al-Muttalib",
+    "role": "Paternal aunt of the Prophet ﷺ, mother of Zaynab bint Jahsh",
+    "bio": "Umayma bint Abd al-Muttalib was a paternal aunt of the Prophet ﷺ, a daughter of Abd al-Muttalib and a sister of Abdullah and Abu Talib. Genealogical notices identify her as the mother of Zaynab bint Jahsh, who married the Prophet ﷺ; Zaynab was therefore his cousin. Information about Umayma’s life is sparse, and her possible conversion to Islam is disputed.",
+    "bioSections": [
+      {
+        "heading": "Family position",
+        "body": "Umayma belonged to the Hashimite family: she was a daughter of Abd al-Muttalib and a sister of Abdullah, the Prophet’s father, as well as Abu Talib. She was therefore Muhammad’s paternal aunt. Genealogical notices identify her as the wife of Jahsh ibn Riʿab and the mother of Zaynab bint Jahsh."
+      },
+      {
+        "heading": "Connection to the Sīrah",
+        "body": "Her place in the Sīrah is primarily genealogical. Her daughter Zaynab bint Jahsh married the Prophet ﷺ after her marriage to Zayd ibn Haritha. This family connection explains the cousin relationship between Zaynab and Muhammad ﷺ. The profile therefore links Umayma to her daughter’s biography and to the family tree without assigning her a narrative role that the sources do not describe."
+      },
+      {
+        "heading": "Reading notes",
+        "body": "The early biographical notices about Umayma are few. Ibn Saʿd includes her among women of the Prophet’s family, while Ibn Ishaq does not count her among the aunts who accepted Islam, according to the summary transmitted by Ibn Hajar. Her conversion is therefore disputed. Details of her life should not be supplied by conjecture."
+      }
+    ]
+  },
+  "abu_sufyan": {
+    "name": "Abu Sufyan ibn Harb",
+    "role": "Quraysh notable and father of Umm Habiba",
+    "bio": "Abu Sufyan ibn Harb (Sakhr ibn Harb) was a prominent Quraysh leader in Makkah. He led the caravan associated with the events preceding Badr, commanded the Meccan forces at Uhud and took part in the confederate coalition at the Trench. Biographical reports place his conversion to Islam on the eve of the conquest of Makkah. He was the father of Umm Habiba, a wife of the Prophet ﷺ.",
+    "bioSections": [
+      {
+        "heading": "Place in the Sīrah",
+        "body": "The sources present Abu Sufyan as a merchant and a leading figure of Quraysh. The caravan he led forms part of the context of Badr; he later commanded the Meccan forces at Uhud and played a role in the confederate coalition at the Trench. Reports say he entered Islam on the eve of the conquest of Makkah and later took part in the events of Hunayn."
+      },
+      {
+        "heading": "Family connections and alliances",
+        "body": "He was the father of Ramla, known as Umm Habiba, one of the wives of the Prophet ﷺ. He was therefore the Prophet’s father-in-law by marriage. This family connection is shown separately from his political and military relations with the Muslim community."
+      },
+      {
+        "heading": "Reading notes",
+        "body": "Sources differ on some details of his negotiations, conversion and role in events before the conquest. Sīrah accounts and later traditions do not always provide the same level of precision. This profile distinguishes events supported by hadith from details drawn from historical chronicles."
+      }
+    ]
+  }
+}
