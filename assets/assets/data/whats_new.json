@@ -1,0 +1,55 @@
+[
+ {
+  "date": "2026-12-08",
+  "version": "1.0.0",
+  "fr": [
+   "Version 1.0 !",
+   "Nouvelle fresque de l’arbre du Prophète ﷺ, d’Adnân à ses petits-enfants, à zoomer depuis l’arbre généalogique (en français, anglais et arabe).",
+   "Biographies bien plus complètes pour 24 grandes figures : les califes, Fâtima, Aïcha, les Mères des croyants, Hamza, Bilâl, Khâlid…",
+   "Carte plus nette quand on zoome sur une ville."
+  ],
+  "en": [
+   "Version 1.0!",
+   "New poster of the Prophet’s ﷺ family tree, from Adnan to his grandchildren, zoomable from the family tree (in French, English and Arabic).",
+   "Much fuller biographies for 24 major figures: the caliphs, Fatima, Aisha, the Mothers of the Believers, Hamza, Bilal, Khalid…",
+   "Sharper map when zooming on a city."
+  ],
+  "ar": [
+   "الإصدار 1.0!",
+   "لوحة جديدة لشجرة نسب النبيّ ﷺ من عدنان إلى أحفاده، قابلة للتكبير من شجرة العائلة (بالفرنسية والإنجليزية والعربية).",
+   "سِيَر أوفى لأربع وعشرين شخصية: الخلفاء وفاطمة وعائشة وأمّهات المؤمنين وحمزة وبلال وخالد…",
+   "خريطة أوضح عند التكبير على مدينة."
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "version": "1.2.1",
+  "fr": [
+   "Une nouvelle fiche sort chaque jour, à 10 h.",
+   "Parcours du jour : une fiche par jour, dans l’ordre de la Sîra, avec ta série de jours.",
+   "Les 79 fiches racontent maintenant l’événement d’après les livres de Sîra (Ibn Isḥāq, Ibn Hishām, al-Ḥalabī, Muḥammad Riḍā…), en français, anglais et arabe.",
+   "20 nouveaux compagnons et des biographies plus longues.",
+   "Recherche dans tous les livres depuis une fiche.",
+   "Carte redessinée, graphe et arbre plus faciles à parcourir.",
+   "Le Coran et les hadiths s’ouvrent dans Islamic Library, l’appli gratuite."
+  ],
+  "en": [
+   "A new entry comes out every day at 10 am.",
+   "Daily path: one entry a day, in the order of the Seerah, with your day streak.",
+   "All 79 entries now tell the event from the Seerah books (Ibn Ishaq, Ibn Hisham, al-Halabi, Muhammad Rida…), in French, English and Arabic.",
+   "20 new companions and longer biographies.",
+   "Search every book from an entry.",
+   "Redrawn map, easier graph and family tree.",
+   "The Quran and hadith open in Islamic Library, the free app."
+  ],
+  "ar": [
+   "تصدر بطاقة جديدة كل يوم الساعة العاشرة صباحًا.",
+   "مسار اليوم: بطاقة واحدة كل يوم بترتيب السيرة مع عدد أيامك المتتالية.",
+   "البطاقات الـ79 تروي الآن الحدث من كتب السيرة (ابن إسحاق وابن هشام والحلبي ومحمد رضا…) بالفرنسية والإنجليزية والعربية.",
+   "20 صحابيًا جديدًا وسير أطول.",
+   "البحث في كل الكتب من البطاقة.",
+   "خريطة جديدة ورسم وشجرة أسهل في التصفح.",
+   "القرآن والحديث يُفتحان في تطبيق المكتبة الإسلامية المجاني."
+  ]
+ }
+]

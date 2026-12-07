@@ -1,0 +1,714 @@
+[
+  {
+    "week": 1,
+    "releaseDate": "2026-11-16",
+    "titleFr": "Lot éditorial 01",
+    "titleEn": "Editorial batch 01",
+    "titleAr": "الدفعة التحريرية 01",
+    "eventIds": [
+      "guardianship",
+      "shepherd",
+      "syria_trip",
+      "hilf_fudul",
+      "marriage_khadijah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 5
+  },
+  {
+    "week": 2,
+    "releaseDate": "2026-11-23",
+    "titleFr": "Lot éditorial 02",
+    "titleEn": "Editorial batch 02",
+    "titleAr": "الدفعة التحريرية 02",
+    "eventIds": [
+      "kaaba_rebuild",
+      "hira_retreat",
+      "first_revelation",
+      "waraqah_meeting",
+      "first_believers"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 5
+  },
+  {
+    "week": 3,
+    "releaseDate": "2026-11-30",
+    "titleFr": "Lot éditorial 03",
+    "titleEn": "Editorial batch 03",
+    "titleAr": "الدفعة التحريرية 03",
+    "eventIds": [
+      "first_prayers",
+      "fatrah",
+      "secret_preaching",
+      "dar_arqam",
+      "warn_kin"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 5
+  },
+  {
+    "week": 4,
+    "releaseDate": "2026-12-07",
+    "titleFr": "Lot éditorial 04",
+    "titleEn": "Editorial batch 04",
+    "titleAr": "الدفعة التحريرية 04",
+    "eventIds": [
+      "safa_call",
+      "quraysh_accusations",
+      "abu_talib_protection",
+      "weak_persecuted",
+      "quraysh_pressure"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 5
+  },
+  {
+    "week": 5,
+    "releaseDate": "2026-12-08",
+    "titleFr": "Fiche du jour 05",
+    "titleEn": "Entry of the day 05",
+    "titleAr": "بطاقة اليوم 05",
+    "eventIds": [
+      "compromise_offer"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 6,
+    "releaseDate": "2026-12-09",
+    "titleFr": "Fiche du jour 06",
+    "titleEn": "Entry of the day 06",
+    "titleAr": "بطاقة اليوم 06",
+    "eventIds": [
+      "uqbah_abu_bakr"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 7,
+    "releaseDate": "2026-12-10",
+    "titleFr": "Fiche du jour 07",
+    "titleEn": "Entry of the day 07",
+    "titleAr": "بطاقة اليوم 07",
+    "eventIds": [
+      "hamzah_islam"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 8,
+    "releaseDate": "2026-12-11",
+    "titleFr": "Fiche du jour 08",
+    "titleEn": "Entry of the day 08",
+    "titleAr": "بطاقة اليوم 08",
+    "eventIds": [
+      "umar_islam"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 9,
+    "releaseDate": "2026-12-12",
+    "titleFr": "Fiche du jour 09",
+    "titleEn": "Entry of the day 09",
+    "titleAr": "بطاقة اليوم 09",
+    "eventIds": [
+      "first_habasha"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 10,
+    "releaseDate": "2026-12-13",
+    "titleFr": "Fiche du jour 10",
+    "titleEn": "Entry of the day 10",
+    "titleAr": "بطاقة اليوم 10",
+    "eventIds": [
+      "second_habasha"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 11,
+    "releaseDate": "2026-12-14",
+    "titleFr": "Fiche du jour 11",
+    "titleEn": "Entry of the day 11",
+    "titleAr": "بطاقة اليوم 11",
+    "eventIds": [
+      "najashi_audience"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 12,
+    "releaseDate": "2026-12-15",
+    "titleFr": "Fiche du jour 12",
+    "titleEn": "Entry of the day 12",
+    "titleAr": "بطاقة اليوم 12",
+    "eventIds": [
+      "boycott"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 13,
+    "releaseDate": "2026-12-16",
+    "titleFr": "Fiche du jour 13",
+    "titleEn": "Entry of the day 13",
+    "titleAr": "بطاقة اليوم 13",
+    "eventIds": [
+      "year_sorrow"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 14,
+    "releaseDate": "2026-12-17",
+    "titleFr": "Fiche du jour 14",
+    "titleEn": "Entry of the day 14",
+    "titleAr": "بطاقة اليوم 14",
+    "eventIds": [
+      "tribes_presentation"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 15,
+    "releaseDate": "2026-12-18",
+    "titleFr": "Fiche du jour 15",
+    "titleEn": "Entry of the day 15",
+    "titleAr": "بطاقة اليوم 15",
+    "eventIds": [
+      "taif_trip"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 16,
+    "releaseDate": "2026-12-19",
+    "titleFr": "Fiche du jour 16",
+    "titleEn": "Entry of the day 16",
+    "titleAr": "بطاقة اليوم 16",
+    "eventIds": [
+      "mutim_protection"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 17,
+    "releaseDate": "2026-12-20",
+    "titleFr": "Fiche du jour 17",
+    "titleEn": "Entry of the day 17",
+    "titleAr": "بطاقة اليوم 17",
+    "eventIds": [
+      "isra_miraj"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 18,
+    "releaseDate": "2026-12-21",
+    "titleFr": "Fiche du jour 18",
+    "titleEn": "Entry of the day 18",
+    "titleAr": "بطاقة اليوم 18",
+    "eventIds": [
+      "five_prayers"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 19,
+    "releaseDate": "2026-12-22",
+    "titleFr": "Fiche du jour 19",
+    "titleEn": "Entry of the day 19",
+    "titleAr": "بطاقة اليوم 19",
+    "eventIds": [
+      "isra_reaction"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 20,
+    "releaseDate": "2026-12-23",
+    "titleFr": "Fiche du jour 20",
+    "titleEn": "Entry of the day 20",
+    "titleAr": "بطاقة اليوم 20",
+    "eventIds": [
+      "khazraj_meeting"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 21,
+    "releaseDate": "2026-12-24",
+    "titleFr": "Fiche du jour 21",
+    "titleEn": "Entry of the day 21",
+    "titleAr": "بطاقة اليوم 21",
+    "eventIds": [
+      "first_aqabah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 22,
+    "releaseDate": "2026-12-25",
+    "titleFr": "Fiche du jour 22",
+    "titleEn": "Entry of the day 22",
+    "titleAr": "بطاقة اليوم 22",
+    "eventIds": [
+      "musab_madinah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 23,
+    "releaseDate": "2026-12-26",
+    "titleFr": "Fiche du jour 23",
+    "titleEn": "Entry of the day 23",
+    "titleAr": "بطاقة اليوم 23",
+    "eventIds": [
+      "second_aqabah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 24,
+    "releaseDate": "2026-12-27",
+    "titleFr": "Fiche du jour 24",
+    "titleEn": "Entry of the day 24",
+    "titleAr": "بطاقة اليوم 24",
+    "eventIds": [
+      "companions_migrate"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 25,
+    "releaseDate": "2026-12-28",
+    "titleFr": "Fiche du jour 25",
+    "titleEn": "Entry of the day 25",
+    "titleAr": "بطاقة اليوم 25",
+    "eventIds": [
+      "dar_nadwa_plot"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 26,
+    "releaseDate": "2026-12-29",
+    "titleFr": "Fiche du jour 26",
+    "titleEn": "Entry of the day 26",
+    "titleAr": "بطاقة اليوم 26",
+    "eventIds": [
+      "thawr_cave"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 27,
+    "releaseDate": "2026-12-30",
+    "titleFr": "Fiche du jour 27",
+    "titleEn": "Entry of the day 27",
+    "titleAr": "بطاقة اليوم 27",
+    "eventIds": [
+      "suraqah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 28,
+    "releaseDate": "2026-12-31",
+    "titleFr": "Fiche du jour 28",
+    "titleEn": "Entry of the day 28",
+    "titleAr": "بطاقة اليوم 28",
+    "eventIds": [
+      "quba_arrival"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 29,
+    "releaseDate": "2027-01-01",
+    "titleFr": "Fiche du jour 29",
+    "titleEn": "Entry of the day 29",
+    "titleAr": "بطاقة اليوم 29",
+    "eventIds": [
+      "arrive_madinah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 30,
+    "releaseDate": "2027-01-02",
+    "titleFr": "Fiche du jour 30",
+    "titleEn": "Entry of the day 30",
+    "titleAr": "بطاقة اليوم 30",
+    "eventIds": [
+      "masjid_nabawi"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 31,
+    "releaseDate": "2027-01-03",
+    "titleFr": "Fiche du jour 31",
+    "titleEn": "Entry of the day 31",
+    "titleAr": "بطاقة اليوم 31",
+    "eventIds": [
+      "muakhat"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 32,
+    "releaseDate": "2027-01-04",
+    "titleFr": "Fiche du jour 32",
+    "titleEn": "Entry of the day 32",
+    "titleAr": "بطاقة اليوم 32",
+    "eventIds": [
+      "madinah_charter"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 33,
+    "releaseDate": "2027-01-05",
+    "titleFr": "Fiche du jour 33",
+    "titleEn": "Entry of the day 33",
+    "titleAr": "بطاقة اليوم 33",
+    "eventIds": [
+      "adhan"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 34,
+    "releaseDate": "2027-01-06",
+    "titleFr": "Fiche du jour 34",
+    "titleEn": "Entry of the day 34",
+    "titleAr": "بطاقة اليوم 34",
+    "eventIds": [
+      "qibla_change"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 35,
+    "releaseDate": "2027-01-07",
+    "titleFr": "Fiche du jour 35",
+    "titleEn": "Entry of the day 35",
+    "titleAr": "بطاقة اليوم 35",
+    "eventIds": [
+      "ramadan_fasting"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 36,
+    "releaseDate": "2027-01-08",
+    "titleFr": "Fiche du jour 36",
+    "titleEn": "Entry of the day 36",
+    "titleAr": "بطاقة اليوم 36",
+    "eventIds": [
+      "badr"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 37,
+    "releaseDate": "2027-01-09",
+    "titleFr": "Fiche du jour 37",
+    "titleEn": "Entry of the day 37",
+    "titleAr": "بطاقة اليوم 37",
+    "eventIds": [
+      "banu_qaynuqa"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 38,
+    "releaseDate": "2027-01-10",
+    "titleFr": "Fiche du jour 38",
+    "titleEn": "Entry of the day 38",
+    "titleAr": "بطاقة اليوم 38",
+    "eventIds": [
+      "uhud"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 39,
+    "releaseDate": "2027-01-11",
+    "titleFr": "Fiche du jour 39",
+    "titleEn": "Entry of the day 39",
+    "titleAr": "بطاقة اليوم 39",
+    "eventIds": [
+      "banu_nadir"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 40,
+    "releaseDate": "2027-01-12",
+    "titleFr": "Fiche du jour 40",
+    "titleEn": "Entry of the day 40",
+    "titleAr": "بطاقة اليوم 40",
+    "eventIds": [
+      "khandaq"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 41,
+    "releaseDate": "2027-01-13",
+    "titleFr": "Fiche du jour 41",
+    "titleEn": "Entry of the day 41",
+    "titleAr": "بطاقة اليوم 41",
+    "eventIds": [
+      "banu_qurayza"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 42,
+    "releaseDate": "2027-01-14",
+    "titleFr": "Fiche du jour 42",
+    "titleEn": "Entry of the day 42",
+    "titleAr": "بطاقة اليوم 42",
+    "eventIds": [
+      "banu_mustaliq"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 43,
+    "releaseDate": "2027-01-15",
+    "titleFr": "Fiche du jour 43",
+    "titleEn": "Entry of the day 43",
+    "titleAr": "بطاقة اليوم 43",
+    "eventIds": [
+      "dhat_riqa"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 44,
+    "releaseDate": "2027-01-16",
+    "titleFr": "Fiche du jour 44",
+    "titleEn": "Entry of the day 44",
+    "titleAr": "بطاقة اليوم 44",
+    "eventIds": [
+      "ridwan"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 45,
+    "releaseDate": "2027-01-17",
+    "titleFr": "Fiche du jour 45",
+    "titleEn": "Entry of the day 45",
+    "titleAr": "بطاقة اليوم 45",
+    "eventIds": [
+      "hudaybiyyah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 46,
+    "releaseDate": "2027-01-18",
+    "titleFr": "Fiche du jour 46",
+    "titleEn": "Entry of the day 46",
+    "titleAr": "بطاقة اليوم 46",
+    "eventIds": [
+      "letters_rulers"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 47,
+    "releaseDate": "2027-01-19",
+    "titleFr": "Fiche du jour 47",
+    "titleEn": "Entry of the day 47",
+    "titleAr": "بطاقة اليوم 47",
+    "eventIds": [
+      "khaybar"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 48,
+    "releaseDate": "2027-01-20",
+    "titleFr": "Fiche du jour 48",
+    "titleEn": "Entry of the day 48",
+    "titleAr": "بطاقة اليوم 48",
+    "eventIds": [
+      "wadi_al_qura"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 49,
+    "releaseDate": "2027-01-21",
+    "titleFr": "Fiche du jour 49",
+    "titleEn": "Entry of the day 49",
+    "titleAr": "بطاقة اليوم 49",
+    "eventIds": [
+      "mutah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 50,
+    "releaseDate": "2027-01-22",
+    "titleFr": "Fiche du jour 50",
+    "titleEn": "Entry of the day 50",
+    "titleAr": "بطاقة اليوم 50",
+    "eventIds": [
+      "fath_makkah"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 51,
+    "releaseDate": "2027-01-23",
+    "titleFr": "Fiche du jour 51",
+    "titleEn": "Entry of the day 51",
+    "titleAr": "بطاقة اليوم 51",
+    "eventIds": [
+      "hunayn"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 52,
+    "releaseDate": "2027-01-24",
+    "titleFr": "Fiche du jour 52",
+    "titleEn": "Entry of the day 52",
+    "titleAr": "بطاقة اليوم 52",
+    "eventIds": [
+      "siege_taif"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 53,
+    "releaseDate": "2027-01-25",
+    "titleFr": "Fiche du jour 53",
+    "titleEn": "Entry of the day 53",
+    "titleAr": "بطاقة اليوم 53",
+    "eventIds": [
+      "tabuk"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 54,
+    "releaseDate": "2027-01-26",
+    "titleFr": "Fiche du jour 54",
+    "titleEn": "Entry of the day 54",
+    "titleAr": "بطاقة اليوم 54",
+    "eventIds": [
+      "najashi_funeral"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 55,
+    "releaseDate": "2027-01-27",
+    "titleFr": "Fiche du jour 55",
+    "titleEn": "Entry of the day 55",
+    "titleAr": "بطاقة اليوم 55",
+    "eventIds": [
+      "delegations"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 56,
+    "releaseDate": "2027-01-28",
+    "titleFr": "Fiche du jour 56",
+    "titleEn": "Entry of the day 56",
+    "titleAr": "بطاقة اليوم 56",
+    "eventIds": [
+      "delegation_thaqif"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 57,
+    "releaseDate": "2027-01-29",
+    "titleFr": "Fiche du jour 57",
+    "titleEn": "Entry of the day 57",
+    "titleAr": "بطاقة اليوم 57",
+    "eventIds": [
+      "farewell_hajj"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  },
+  {
+    "week": 58,
+    "releaseDate": "2027-01-30",
+    "titleFr": "Fiche du jour 58",
+    "titleEn": "Entry of the day 58",
+    "titleAr": "بطاقة اليوم 58",
+    "eventIds": [
+      "death_prophet"
+    ],
+    "status": "planned",
+    "eventsPerWeek": 1
+  }
+]

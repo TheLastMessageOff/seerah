@@ -1,0 +1,530 @@
+[
+ {
+  "id": "muhammad",
+  "nameAr": "محمد ﷺ",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "khadijah",
+  "nameAr": "خديجة بنت خويلد",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "abu_bakr",
+  "nameAr": "أبو بكر الصديق",
+  "free": true,
+  "group": "companion"
+ },
+ {
+  "id": "abu_talib",
+  "nameAr": "أبو طالب",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "aminah",
+  "nameAr": "آمنة بنت وهب",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "abdullah",
+  "nameAr": "عبد الله بن عبد المطلب",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "abd_al_muttalib",
+  "nameAr": "عبد المطلب",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "halimah",
+  "nameAr": "حليمة السعدية",
+  "free": true,
+  "group": "family"
+ },
+ {
+  "id": "ali",
+  "nameAr": "علي بن أبي طالب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "bilal",
+  "nameAr": "بلال بن رباح",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "hamzah",
+  "nameAr": "حمزة بن عبد المطلب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umar",
+  "nameAr": "عمر بن الخطاب",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "uthman",
+  "nameAr": "عثمان بن عفان",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "zayd",
+  "nameAr": "زيد بن حارثة",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "jafar",
+  "nameAr": "جعفر بن أبي طالب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "najashi",
+  "nameAr": "النجاشي (أصحمة)",
+  "free": false,
+  "group": "other"
+ },
+ {
+  "id": "musab",
+  "nameAr": "مصعب بن عمير",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abu_ayyub",
+  "nameAr": "أبو أيوب الأنصاري",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abu_lahab",
+  "nameAr": "أبو لهب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "waraqah",
+  "nameAr": "ورقة بن نوفل",
+  "free": false,
+  "group": "other"
+ },
+ {
+  "id": "sumayyah",
+  "nameAr": "سمية بنت خياط",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "aisha",
+  "nameAr": "عائشة بنت أبي بكر",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "hashim",
+  "nameAr": "هاشم",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "abd_manaf",
+  "nameAr": "عبد مناف",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "qusayy",
+  "nameAr": "قصي بن كلاب",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "kilab",
+  "nameAr": "كلاب بن مرة",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "murrah",
+  "nameAr": "مرة بن كعب",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "kab",
+  "nameAr": "كعب بن لؤي",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "luayy",
+  "nameAr": "لؤي بن غالب",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "ghalib",
+  "nameAr": "غالب بن فهر",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "fihr",
+  "nameAr": "فهر بن مالك",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "malik_ancestor",
+  "nameAr": "مالك بن النضر",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "al_nadr",
+  "nameAr": "النضر بن كنانة",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "kinana",
+  "nameAr": "كنانة بن خزيمة",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "khuzayma",
+  "nameAr": "خزيمة بن مدركة",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "mudrika",
+  "nameAr": "مدركة بن إلياس",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "ilyas",
+  "nameAr": "إلياس بن مضر",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "mudar",
+  "nameAr": "مضر بن نزار",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "nizar",
+  "nameAr": "نزار بن معد",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "maadd",
+  "nameAr": "معد بن عدنان",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "adnan",
+  "nameAr": "عدنان",
+  "free": false,
+  "group": "ancestor"
+ },
+ {
+  "id": "fatimah_bint_asad",
+  "nameAr": "فاطمة بنت أسد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "al_abbas",
+  "nameAr": "العباس بن عبد المطلب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "safiyyah_bint_abd_al_muttalib",
+  "nameAr": "صفية بنت عبد المطلب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "al_harith",
+  "nameAr": "الحارث بن عبد المطلب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "qasim",
+  "nameAr": "القاسم بن محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "zaynab_bint_muhammad",
+  "nameAr": "زينب بنت محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "ruqayyah",
+  "nameAr": "رقية بنت محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umm_kulthum",
+  "nameAr": "أم كلثوم بنت محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "fatimah_bint_muhammad",
+  "nameAr": "فاطمة بنت محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "abdullah_ibn_muhammad",
+  "nameAr": "عبد الله بن محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "ibrahim",
+  "nameAr": "إبراهيم بن محمد",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "hasan",
+  "nameAr": "الحسن بن علي",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "husayn",
+  "nameAr": "الحسين بن علي",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umama",
+  "nameAr": "أمامة بنت أبي العاص",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "abu_al_as",
+  "nameAr": "أبو العاص بن الربيع",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "sawda",
+  "nameAr": "سودة بنت زمعة",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "hafsa",
+  "nameAr": "حفصة بنت عمر",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umm_salama",
+  "nameAr": "أم سلمة",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "zaynab_bint_jahsh",
+  "nameAr": "زينب بنت جحش",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "juwayriya",
+  "nameAr": "جويرية بنت الحارث",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "safiyya_bint_huyayy",
+  "nameAr": "صفية بنت حيي",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umm_habiba",
+  "nameAr": "أم حبيبة",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "maymuna",
+  "nameAr": "ميمونة بنت الحارث",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "mariya_al_qibtiyya",
+  "nameAr": "مارية القبطية",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "zaynab_bint_khuzayma",
+  "nameAr": "زينب بنت خزيمة",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "umayma_bint_abd_al_muttalib",
+  "nameAr": "أميمة بنت عبد المطلب",
+  "free": false,
+  "group": "family"
+ },
+ {
+  "id": "abu_sufyan",
+  "nameAr": "أبو سفيان بن حرب",
+  "free": false,
+  "group": "other"
+ },
+ {
+  "id": "ammar",
+  "nameAr": "عمار بن ياسر",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "khabbab",
+  "nameAr": "خباب بن الأرت",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "saad_abi_waqqas",
+  "nameAr": "سعد بن أبي وقاص",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abd_al_rahman_ibn_awf",
+  "nameAr": "عبد الرحمن بن عوف",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "zubayr",
+  "nameAr": "الزبير بن العوام",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "talha",
+  "nameAr": "طلحة بن عبيد الله",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abu_ubayda",
+  "nameAr": "أبو عبيدة بن الجراح",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "saad_ibn_muadh",
+  "nameAr": "سعد بن معاذ",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "asad_ibn_zurara",
+  "nameAr": "أسعد بن زرارة",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "usayd",
+  "nameAr": "أسيد بن حضير",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "salman",
+  "nameAr": "سلمان الفارسي",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abu_dharr",
+  "nameAr": "أبو ذر الغفاري",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "muadh_ibn_jabal",
+  "nameAr": "معاذ بن جبل",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "khalid",
+  "nameAr": "خالد بن الوليد",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "ibn_masud",
+  "nameAr": "عبد الله بن مسعود",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "suhayb",
+  "nameAr": "صهيب الرومي",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "asma",
+  "nameAr": "أسماء بنت أبي بكر",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abdullah_ibn_rawaha",
+  "nameAr": "عبد الله بن رواحة",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "abu_salama",
+  "nameAr": "أبو سلمة بن عبد الأسد",
+  "free": false,
+  "group": "companion"
+ },
+ {
+  "id": "hassan",
+  "nameAr": "حسان بن ثابت",
+  "free": false,
+  "group": "companion"
+ }
+]
